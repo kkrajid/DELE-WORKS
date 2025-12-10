@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Assignment</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; }
+        .container { background-color: #ffffff; border-radius: 8px; padding: 30px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+        .button { display: inline-block; background-color: #4a6bff; color: white !important; text-decoration: none; padding: 12px 25px; border-radius: 5px; font-weight: 500; margin: 20px 0; text-align: center; }
+        .footer { margin-top: 30px; font-size: 14px; color: #7f8c8d; text-align: center; border-top: 1px solid #eee; padding-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>New Task Assignment</h2>
+        <p>Hello {{ user.username }},</p>
+        <p>You have been assigned a new task in project <strong>{{ project.name }}</strong>:</p>
+        
+        <p><strong>{{ task.title }}</strong></p>
+        <ul>
+            <li>Priority: {{ task.get_priority_display }}</li>
+            <li>Due Date: {{ task.due_date }}</li>
+            <li>Status: {{ task.status }}</li>
+        </ul>
+        
+        <p style="text-align: center;">
+            <a href="{{ task_url }}" class="button">View Task</a>
+        </p>
+        
+        <div class="footer">
+            <p>This is an automated notification. Please do not reply to this email.</p>
+        </div>
+    </div>
+</body>
+</html>

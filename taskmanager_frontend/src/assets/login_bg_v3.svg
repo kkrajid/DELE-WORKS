@@ -1,0 +1,33 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  
+  <!-- Abstract Circuit Pattern -->
+  <g stroke="#CBD5E1" stroke-width="2" fill="none">
+    <path d="M50 50 H 200 V 150 H 350"/>
+    <path d="M600 50 H 500 V 200 H 400"/>
+    <path d="M50 550 H 150 V 400 H 300"/>
+    <path d="M750 550 H 650 V 450 H 500"/>
+    <path d="M100 300 H 700"/>
+    <path d="M400 50 V 550"/>
+  </g>
+
+  <!-- Nodes -->
+  <g fill="#E42527" opacity="0.15">
+    <circle cx="200" cy="150" r="6"/>
+    <circle cx="350" cy="150" r="6"/>
+    <circle cx="500" cy="200" r="6"/>
+    <circle cx="400" cy="200" r="8"/>
+    <circle cx="150" cy="400" r="6"/>
+    <circle cx="300" cy="400" r="6"/>
+    <circle cx="650" cy="450" r="6"/>
+    <circle cx="500" cy="450" r="6"/>
+    <circle cx="100" cy="300" r="4"/>
+    <circle cx="700" cy="300" r="4"/>
+    <circle cx="400" cy="50" r="4"/>
+    <circle cx="400" cy="550" r="4"/>
+  </g>
+
+  <!-- Large decorative circles -->
+  <circle cx="0" cy="0" r="200" fill="#E2E8F0" opacity="0.3"/>
+  <circle cx="800" cy="600" r="300" fill="#E2E8F0" opacity="0.3"/>
+</svg>

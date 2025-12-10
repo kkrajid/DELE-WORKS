@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modal animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Zoho Puvi font support - if you have Puvi font files, uncomment and add @font-face declarations */
+/* 
+@font-face {
+  font-family: 'Zoho Puvi';
+  src: url('/fonts/ZohoPuvi-Regular.woff2') format('woff2'),
+       url('/fonts/ZohoPuvi-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zoho Puvi';
+  src: url('/fonts/ZohoPuvi-Medium.woff2') format('woff2'),
+       url('/fonts/ZohoPuvi-Medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zoho Puvi';
+  src: url('/fonts/ZohoPuvi-Semibold.woff2') format('woff2'),
+       url('/fonts/ZohoPuvi-Semibold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zoho Puvi';
+  src: url('/fonts/ZohoPuvi-Bold.woff2') format('woff2'),
+       url('/fonts/ZohoPuvi-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+/* Base font configuration - Zoho-like typography */
+/* Using Inter as primary font (similar to Zoho Puvi) with Puvi as optional fallback */
+@layer base {
+  body {
+    font-family: 'Inter', 'Zoho Puvi', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-weight: 400;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600; /* Semibold for headings */
+  }
+  
+  .font-medium {
+    font-weight: 500;
+  }
+  
+  .font-semibold {
+    font-weight: 600;
+  }
+  
+  .font-bold {
+    font-weight: 700;
+  }
+}
